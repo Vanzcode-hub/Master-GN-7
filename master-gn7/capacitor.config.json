@@ -1,0 +1,14 @@
+
+{
+  "appId": "com.mastergn7.app",
+  "appName": "MASTER GN7",
+  "webDir": ".",
+  "bundledWebRuntime": false,
+  "server": {
+    "androidScheme": "https",
+    "cleartext": true
+  },
+  "android": {
+    "allowMixedContent": true
+  }
+}
